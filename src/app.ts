@@ -64,7 +64,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       </div>
     </div>
     <div class="round-end-overlay hidden" id="round-end-overlay" role="dialog" aria-modal="true" aria-labelledby="round-end-title">
-      <div class="round-end-card"><span class="eyebrow">FINAL WHISTLE</span><h2 id="round-end-title">ROUND WON</h2><p id="round-end-score">20 - 0</p><small id="round-end-team">RED NOSE REBELS</small><div class="round-end-actions"><button id="rematch-button" type="button">REMATCH</button><button id="round-main-menu" type="button">MAIN MENU</button></div></div>
+      <div class="round-end-card"><span class="eyebrow">FINAL WHISTLE</span><h2 id="round-end-title">MATCH ENDED</h2><p id="round-end-score">20 - 0</p><small id="round-end-team">RED NOSE REBELS</small><strong class="round-end-question">RESET THE ROUND?</strong><div class="round-end-actions"><button id="rematch-button" type="button">YES — RESET ROUND</button><button id="round-main-menu" type="button">NO — MAIN MENU</button></div></div>
     </div>
     <footer class="page-footer"><span>BUILT FOR THE BACK ROW</span><span>NO ACTUAL PAPER WAS WASTED</span><span>© SPITBALLMASTERS CLUB</span></footer>
   </div>
@@ -235,11 +235,11 @@ let countdownTimer: number | undefined
 function showRoundEnd(winner: 'red' | 'blue', score: Record<'red' | 'blue', number>) {
   scene.setMatchActive(false)
   const redWon = winner === 'red'
-  byId<HTMLElement>('round-end-title').textContent = 'ROUND WON'
+  byId<HTMLElement>('round-end-title').textContent = 'MATCH ENDED'
   byId<HTMLElement>('round-end-score').textContent = `${score.red} - ${score.blue}`
   byId<HTMLElement>('round-end-team').textContent = redWon ? 'RED NOSE REBELS' : 'BLUE RIBBON CLUB'
   byId<HTMLElement>('round-end-overlay').classList.remove('hidden')
-  byId<HTMLElement>('match-status').textContent = `${redWon ? 'RED NOSE REBELS' : 'BLUE RIBBON CLUB'} WON`
+  byId<HTMLElement>('match-status').textContent = 'MATCH ENDED'
 }
 
 window.addEventListener('match:end', (event) => {

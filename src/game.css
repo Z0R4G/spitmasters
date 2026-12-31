@@ -78,6 +78,7 @@ h1 { font: 700 43px/.9 var(--condensed); letter-spacing: 0; margin: 18px 0 12px;
 .round-end-card h2 { margin: 8px 0 4px; color: var(--ink); font: 800 48px/.9 var(--condensed); }
 .round-end-card p { margin: 18px 0 4px; color: var(--red); font: 800 58px/.9 var(--condensed); }
 .round-end-card small { color: var(--teal); font: 800 12px var(--condensed); letter-spacing: .12em; }
+.round-end-question { display: block; margin-top: 18px; color: #64766d; font: 800 11px var(--condensed); letter-spacing: .11em; }
 .round-end-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 24px; }
 .round-end-actions button { height: 44px; border: 1px solid #cfd8ce; background: transparent; color: var(--ink); font: 800 11px var(--condensed); letter-spacing: .07em; }
 .round-end-actions button:first-child { border: 0; background: var(--ink); color: #fff9e9; }
